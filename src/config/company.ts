@@ -63,32 +63,32 @@ export const COMPANY_CONFIG: CompanyConfig = {
     {
       id: 'delhi',
       name: 'Delhi Office',
-      address: 'N-6/252A, LGF, Neelkanth Palace',
-      locality: 'Sant Nagar, East of Kailash',
-      city: 'New Delhi',
+      address: 'N-6/252A, LGF, Neelkanth Palace, Sant Nagar',
+      locality: 'New Delhi',
+      city: ' East of Kailash',
       postalCode: '110065',
       country: 'India',
-      isPrimary: true,
+      
     },
     {
       id: 'faridabad',
       name: 'Faridabad Office',
-      address: 'Office No- 610, Tower -04, RPS, 12th Avenue, Mathura Road, Faridabad- 121013 (Haryana) ',
-      locality: 'Faridabad',
+      address: 'Office No- 610, Tower -04, RPS, 12th Avenue, Mathura Road,  ',
+      locality: 'Haryana',
       city: 'Faridabad',
-      postalCode: '121013',
+      postalCode: '121002',
       country: 'India',
-      isPrimary: false,
+      
     },
     {
       id: 'bhopal',
       name: 'Bhopal Office',
-      address: 'E - 8/124, GF, TRILANGA COLONY, GULMOHAR, BHOPAL - 462039',
-      locality: 'Bhopal',
+      address: 'E - 8/124, GF, Trilanga Colony, Gulmohar',
+      locality: 'Madhya Pradesh',
       city: 'Bhopal',
       postalCode: '462039',
       country: 'India',
-      isPrimary: false,
+    
     },
   ],
   contact: {

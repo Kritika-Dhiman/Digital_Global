@@ -96,10 +96,15 @@ export function Footer() {
             <ul className="space-y-3 text-sm text-slate-400">
               <li className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-slate-400 shrink-0 mt-0.5" aria-hidden="true" />
-                <span>
-                  {COMPANY_CONFIG.address.locality}, {COMPANY_CONFIG.address.city}{' '}
-                  {COMPANY_CONFIG.address.postalCode}, {COMPANY_CONFIG.address.country}
-                </span>
+                <div className="space-y-2">
+  {COMPANY_CONFIG.locations.map((location) => (
+    <div key={location.id}>
+      <strong>{location.name}: </strong>
+      {location.address},  {location.city} {' '}
+      , {location.locality}, {location.postalCode}, {location.country}
+    </div>
+  ))}
+</div>
               </li>
               <li className="flex items-start gap-2.5">
                 <Phone className="w-4 h-4 text-slate-400 shrink-0 mt-0.5" aria-hidden="true" />

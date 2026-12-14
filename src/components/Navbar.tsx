@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 import { COMPANY_CONFIG } from '../config/company';
+import logo from '../assets/images/logo.jpeg';
 
 const NAV_LINKS = [
   { label: 'Home', to: '/' },
@@ -29,13 +30,12 @@ export function Navbar() {
           className="inline-flex items-center gap-2.5 text-slate-900 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0066CC] rounded-md py-1"
           aria-label={`${COMPANY_CONFIG.name} Home`}
         >
-          <span
-            aria-hidden="true"
-            className="w-7 h-7 rounded-md bg-[#0F172A] text-white flex items-center justify-center text-xs font-semibold tracking-tight"
-          >
-            DG
-          </span>
-          <span className="text-lg font-semibold tracking-tight text-slate-900">
+          <img
+          src={logo}
+          alt="Digital Global Logo"
+          className="w-12 h-12 object-contain"
+          />
+          <span className="text-lg font-semibold tracking-tight text-[#0066CC]">
             {COMPANY_CONFIG.name}
           </span>
         </Link>
