@@ -424,17 +424,33 @@ export function Contact() {
 
               <dl className="space-y-5 text-sm">
                 <div className="flex items-start gap-3">
-                  <MapPin className="w-5 h-5 text-[#0066CC] shrink-0 mt-0.5" aria-hidden="true" />
-                  <div>
-                    <dt className="font-semibold text-slate-900">Office Location</dt>
-                    <dd className="mt-1 text-slate-600 leading-relaxed">
-                      {COMPANY_CONFIG.address.streetPlaceholder}
-                      <br />
-                      {COMPANY_CONFIG.address.locality}, {COMPANY_CONFIG.address.city} —{' '}
-                      {COMPANY_CONFIG.address.postalCode}, {COMPANY_CONFIG.address.country}
-                    </dd>
-                  </div>
-                </div>
+  <MapPin
+    className="w-5 h-5 text-[#0066CC] shrink-0 mt-0.5"
+    aria-hidden="true"
+  />
+
+  <div>
+    <dt className="font-semibold text-slate-900">
+      Office Locations
+    </dt>
+
+    <dd className="mt-2 space-y-3 text-slate-600 leading-relaxed">
+      {COMPANY_CONFIG.locations.map((location) => (
+        <div key={location.id}>
+          <p className="font-semibold text-slate-800">
+            {location.name}
+          </p>
+          <p>
+            {location.address}
+            <br />
+            {location.locality}, {location.city} —{' '}
+            {location.postalCode}, {location.country}
+          </p>
+        </div>
+      ))}
+    </dd>
+  </div>
+</div>
 
                 <div className="flex items-start gap-3">
                   <Phone className="w-5 h-5 text-[#0066CC] shrink-0 mt-0.5" aria-hidden="true" />

@@ -13,6 +13,15 @@ export interface CompanyConfig {
     postalCode: string;
     country: string;
   };
+  locations: {
+    id: string;
+    name: string;
+    address: string;
+    locality: string;
+    city: string;
+    postalCode: string;
+    country: string;
+  }[];
   contact: {
     phoneDisplay: string;
     phoneHref: string;
@@ -42,7 +51,7 @@ export interface CompanyConfig {
 export const COMPANY_CONFIG: CompanyConfig = {
   name: 'Digital Global',
   tagline: 'B2B Printing Solutions & Equipment Supplier',
-  locationShort: 'Sant Nagar, East of Kailash, New Delhi',
+  locationShort: 'Delhi | Faridabad | Bhopal',
   address: {
     streetPlaceholder: 'N-6/252A, LGF, Neelkanth Palace',
     locality: 'Sant Nagar, East of Kailash',
@@ -50,6 +59,38 @@ export const COMPANY_CONFIG: CompanyConfig = {
     postalCode: '110065',
     country: 'India',
   },
+  locations: [
+    {
+      id: 'delhi',
+      name: 'Delhi Office',
+      address: 'N-6/252A, LGF, Neelkanth Palace',
+      locality: 'Sant Nagar, East of Kailash',
+      city: 'New Delhi',
+      postalCode: '110065',
+      country: 'India',
+      isPrimary: true,
+    },
+    {
+      id: 'faridabad',
+      name: 'Faridabad Office',
+      address: 'Office No- 610, Tower -04, RPS, 12th Avenue, Mathura Road, Faridabad- 121013 (Haryana) ',
+      locality: 'Faridabad',
+      city: 'Faridabad',
+      postalCode: '121013',
+      country: 'India',
+      isPrimary: false,
+    },
+    {
+      id: 'bhopal',
+      name: 'Bhopal Office',
+      address: 'E - 8/124, GF, TRILANGA COLONY, GULMOHAR, BHOPAL - 462039',
+      locality: 'Bhopal',
+      city: 'Bhopal',
+      postalCode: '462039',
+      country: 'India',
+      isPrimary: false,
+    },
+  ],
   contact: {
     phoneDisplay: '+91 9810367578, +91 7840886658, +91 8375036836',
     phoneHref: 'tel:011-35548105',
