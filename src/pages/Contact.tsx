@@ -442,8 +442,8 @@ export function Contact() {
           </p>
           <p>
             {location.address}
-            <br />
-            {location.locality}, {location.city} —{' '}
+            
+            , {location.city} {' '}, {location.locality}- 
             {location.postalCode}, {location.country}
           </p>
         </div>
